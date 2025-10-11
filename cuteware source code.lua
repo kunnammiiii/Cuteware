@@ -6,7 +6,7 @@ LPH_NO_UPVALUES = function(a) return a end
 
 if _G.version == "user" then
 local L_1_ = false;
-if game.PlaceId == 8065776277 and L_1_ then
+if game.PlaceId == 155615604 and L_1_ then
 	repeat
 		wait()
 	until game:IsLoaded()
@@ -22134,4 +22134,5 @@ L_28_.RenderStepped:Connect(function(L_1699_arg0)
 		L_114_.Position = L_1768_ and L_57_.silentAim and Vector2.new(L_34_.ViewportSize.X / 2, L_34_.ViewportSize.Y / 2) or Vector2.new(-2000, -2000)
 	end
 end)    
+
 end
